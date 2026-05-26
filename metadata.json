@@ -1,0 +1,6 @@
+{
+  "name": "Simpul Bangka Barat",
+  "description": "Portal Integrasi & Konsultasi Digital untuk Pertanian, Nelayan, UMKM, Sejarah, Kebencanaan, dan Pendampingan Tambang Rakyat di Kabupaten Bangka Barat.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
